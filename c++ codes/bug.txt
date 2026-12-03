@@ -1,0 +1,7 @@
+i want to add a condition in my code that the user cananot leave the write name slot empty write its condition in this code:
+ rl.question("Enter Student Name: ",function(name){
+    rl.question("Enter Age: ",function(age){
+        rl.question("Enter Semester: ",function(semester){
+            rl.question("Enter Gpa: ",function(gpa) {
+            const student = {
+                id: id,
